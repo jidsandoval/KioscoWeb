@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Kiosco - Energía y Sabor para tu Camino</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container">
+            <div class="logo-section">
+                <div class="logo">
+                    <div class="logo-icon">☕</div>
+                </div>
+                <div class="brand-text">
+                    <h1>El Kiosco</h1>
+                    <p class="tagline">Energía y Sabor para tu Camino</p>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio" class="active">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#bebidas">Bebidas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carrusel de Secciones -->
+    <section id="inicio" class="carousel-section">
+        <div class="carousel-container">
+            <div class="carousel-slides">
+                <!-- Slide 0: Bienvenida Kiosco Moderno -->
+                <div class="carousel-slide active" data-target="inicio" style="background-image: url('img/kioscoModerno.png'); background-size: cover; background-position: center;">
+                </div>
+                <!-- Slide 1: Tortas -->
+                <div class="carousel-slide" data-target="tortas" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('img/torta.jpg');">
+                    <div class="slide-content">
+                        <h2>Tortas</h2>
+                        <p>Deliciosas tortas con los mejores ingredientes</p>
+                        <button class="btn-explorar" data-target="tortas">Ver Tortas</button>
+                    </div>
+                </div>
+                <!-- Slide 2: Hamburguesas -->
+                <div class="carousel-slide" data-target="hamburguesas" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="slide-content">
+                        <h2>Hamburguesas</h2>
+                        <p>Juiciosas hamburguesas para satisfacer tu apetito</p>
+                        <button class="btn-explorar" data-target="hamburguesas">Ver Hamburguesas</button>
+                    </div>
+                </div>
+                <!-- Slide 3: Enchiladas -->
+                <div class="carousel-slide" data-target="enchiladas" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('img/enchiladas.jpg');">
+                    <div class="slide-content">
+                        <h2>Enchiladas</h2>
+                        <p>Enchiladas verdes con diferentes proteínas</p>
+                        <button class="btn-explorar" data-target="enchiladas">Ver Enchiladas</button>
+                    </div>
+                </div>
+                <!-- Slide 4: Chilaquiles -->
+                <div class="carousel-slide" data-target="chilaquiles" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="slide-content">
+                        <h2>Chilaquiles</h2>
+                        <p>Los chilaquiles más sabrosos de la universidad</p>
+                        <button class="btn-explorar" data-target="chilaquiles">Ver Chilaquiles</button>
+                    </div>
+                </div>
+                <!-- Slide 5: Sandwiches -->
+                <div class="carousel-slide" data-target="sandwiches" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="slide-content">
+                        <h2>Sandwiches</h2>
+                        <p>Variedad de sandwiches frescos y deliciosos</p>
+                        <button class="btn-explorar" data-target="sandwiches">Ver Sandwiches</button>
+                    </div>
+                </div>
+                <!-- Slide 6: Café -->
+                <div class="carousel-slide" data-target="bebidas" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="slide-content">
+                        <h2>Café y Bebidas</h2>
+                        <p>Café y bebidas calientes para energizar tu día</p>
+                        <button class="btn-explorar" data-target="bebidas">Ver Bebidas</button>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-controls">
+                <button class="carousel-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                    <span class="dot" data-slide="4"></span>
+                    <span class="dot" data-slide="5"></span>
+                    <span class="dot" data-slide="6"></span>
+                </div>
+                <button class="carousel-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Bienvenida -->
+    <section class="welcome-section">
+        <div class="container">
+            <div class="welcome-content">
+                <h2>¡Bienvenido a El Kiosco!</h2>
+                <p>Tu restaurant universitario de confianza, donde encontrarás los mejores platillos para recargar energías entre clases. Con más de 10 años sirviendo a la comunidad estudiantil, nos enorgullecemos de ofrecer comida deliciosa, fresca y a precios accesibles.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horario Extendido</h3>
+                        <p>Abierto de 7:00 AM a 8:00 PM</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-dollar-sign"></i>
+                        <h3>Precios Estudiantiles</h3>
+                        <p>Los mejores precios para estudiantes</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Ingredientes Frescos</h3>
+                        <p>Preparamos todo al momento</p>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Servicio Rápido</h3>
+                        <p>Perfecto para descansos entre clases</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Menú -->
+    <main id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Nuestro Menú</h2>
+            <p class="section-subtitle">Explora nuestras deliciosas opciones</p>
+            
+            <div class="category-filters">
+                <button class="category-filter active" data-category="all">Todo</button>
+                <button class="category-filter" data-category="tortas">Tortas</button>
+                <button class="category-filter" data-category="hamburguesas">Hamburguesas</button>
+                <button class="category-filter" data-category="enchiladas">Enchiladas</button>
+                <button class="category-filter" data-category="chilaquiles">Chilaquiles</button>
+                <button class="category-filter" data-category="sandwiches">Sandwiches</button>
+                <button class="category-filter" data-category="tacos">Tacos Dorados</button>
+            </div>
+            
+            <div class="menu-items">
+                <!-- Tortas -->
+                <div class="menu-category" id="tortas">
+                    <h3 class="category-title">Tortas</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('img/milanesa.jpg');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Milanesa</h4>
+                                    <span class="price">$60.00</span>
+                                </div>
+                                <p class="card-description">Deliciosa torta de milanesa con lechuga, tomate y aguacate</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('img/pechuga.jpg');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Pechuga empanizada</h4>
+                                    <span class="price">$60.00</span>
+                                </div>
+                                <p class="card-description">Pechuga de pollo empanizada con verduras frescas</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('img/salchicha.jpeg');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Salchicha</h4>
+                                    <span class="price">$45.00</span>
+                                </div>
+                                <p class="card-description">Torta de salchicha con cebolla, chiles y salsa</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1525351484163-7529414344d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Jamón</h4>
+                                    <span class="price">$45.00</span>
+                                </div>
+                                <p class="card-description">Clásica torta de jamón con queso y vegetales</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hamburguesas -->
+                <div class="menu-category" id="hamburguesas">
+                    <h3 class="category-title">Hamburguesas</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Hamburguesa sencilla</h4>
+                                    <span class="price">$60.00</span>
+                                </div>
+                                <p class="card-description">Hamburguesa clásica con carne, queso y verduras</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('img/hamburgesaPapas.jpeg');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Hamburguesa con papas</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Hamburguesa completa acompañada de papas fritas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Enchiladas -->
+                <div class="menu-category" id="enchiladas">
+                    <h3 class="category-title">Enchiladas</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Enchiladas verdes con pollo</h4>
+                                    <span class="price">$75.00</span>
+                                </div>
+                                <p class="card-description">Enchiladas verdes con pollo desmenuzado</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Enchiladas verdes con pechuga empanizada</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Enchiladas verdes con pechuga empanizada</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1600891964092-4316c288032e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Enchiladas verdes con milanesa</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Enchiladas verdes con milanesa de res</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chilaquiles -->
+                <div class="menu-category" id="chilaquiles">
+                    <h3 class="category-title">Chilaquiles</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1626700051175-6818013e1d4f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Chilaquiles verdes con pollo</h4>
+                                    <span class="price">$75.00</span>
+                                </div>
+                                <p class="card-description">Chilaquiles verdes con pollo desmenuzado</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Chilaquiles verdes con pechuga empanizada</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Chilaquiles verdes con pechuga empanizada</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1552332386-1a60d75c5130?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Chilaquiles verdes con milanesa</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Chilaquiles verdes con milanesa de res</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Chilaquiles verdes con pechuga asada</h4>
+                                    <span class="price">$85.00</span>
+                                </div>
+                                <p class="card-description">Chilaquiles verdes con pechuga de pollo asada</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sandwiches -->
+                <div class="menu-category" id="sandwiches">
+                    <h3 class="category-title">Sandwiches</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Sandwich de jamón</h4>
+                                    <span class="price">$45.00</span>
+                                </div>
+                                <p class="card-description">Sandwich clásico de jamón con verduras</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1540713434306-58505cf1b6fc?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Sandwich de salchicha</h4>
+                                    <span class="price">$45.00</span>
+                                </div>
+                                <p class="card-description">Sandwich de salchicha con aderezos</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Sandwich de queso panela</h4>
+                                    <span class="price">$50.00</span>
+                                </div>
+                                <p class="card-description">Sandwich vegetariano con queso panela</p>
+                            </div>
+                        </div>
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1482049016688-2d3e1b311543?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Sandwich de atún</h4>
+                                    <span class="price">$50.00</span>
+                                </div>
+                                <p class="card-description">Sandwich de atún con mayonesa y verduras</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tacos Dorados -->
+                <div class="menu-category" id="tacos">
+                    <h3 class="category-title">Tacos Dorados</h3>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60');"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h4>Orden de 3 tacos dorados</h4>
+                                    <span class="price">$65.00</span>
+                                </div>
+                                <p class="card-description">Orden de 3 tacos dorados acompañados de arroz</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sección de Bebidas -->
+    <section id="bebidas" class="beverages-section">
+        <div class="container">
+            <h2 class="section-title">Bebidas y Café</h2>
+            <p class="section-subtitle">Energía en cada sorbo</p>
+            
+            <div class="beverages-container">
+                <div class="beverage-category">
+                    <h3><i class="fas fa-coffee"></i> Café y Bebidas Calientes</h3>
+                    <div class="beverage-table">
+                        <div class="table-header">
+                            <div class="header-item">Bebida</div>
+                            <div class="header-item">12 Oz</div>
+                            <div class="header-item">16 Oz</div>
+                        </div>
+                        
+                        <div class="table-row">
+                            <div class="table-cell">Café Espresso</div>
+                            <div class="table-cell">$30.00</div>
+                            <div class="table-cell">$45.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Café Americano</div>
+                            <div class="table-cell">$30.00</div>
+                            <div class="table-cell">$45.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Capuchino</div>
+                            <div class="table-cell">$45.00</div>
+                            <div class="table-cell">$55.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Latte</div>
+                            <div class="table-cell">$45.00</div>
+                            <div class="table-cell">$55.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Soyalatte</div>
+                            <div class="table-cell">$45.00</div>
+                            <div class="table-cell">$55.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Chocolate Caliente</div>
+                            <div class="table-cell">$45.00</div>
+                            <div class="table-cell">$55.00</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Té</div>
+                            <div class="table-cell">$20.00</div>
+                            <div class="table-cell">$20.00</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="beverage-category">
+                    <h3><i class="fas fa-mug-hot"></i> Barra de Café</h3>
+                    <div class="beverage-list">
+                        <div class="beverage-item">
+                            <span class="beverage-name">Espresso</span>
+                            <span class="beverage-price">$20.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Americano</span>
+                            <span class="beverage-price">$20.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Capuchino</span>
+                            <span class="beverage-price">$30.00</span>
+                        </div>
+                        <div class="beverage-item">
+                            <span class="beverage-name">Chocolate Caliente</span>
+                            <span class="beverage-price">$30.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer y Contacto -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">☕</div>
+                        <div>
+                            <h3>El Kiosco</h3>
+                            <p class="tagline">Energía y Sabor para tu Camino</p>
+                        </div>
+                    </div>
+                    <p class="footer-text">El restaurant universitario favorito de estudiantes y profesores. Más de 10 años sirviendo calidad y sabor.</p>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Universidad Central, Edificio B, Planta Baja</p>
+                    <p><i class="fas fa-clock"></i> Lunes a Viernes: 7:00 AM - 8:00 PM</p>
+                    <p><i class="fas fa-phone"></i> Tel: 55-1234-5678</p>
+                    <p><i class="fas fa-envelope"></i> contacto@elkiosco.edu.mx</p>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> El Kiosco. Todos los derechos reservados.</p>
+                <p>¡Gracias por elegir El Kiosco!</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
